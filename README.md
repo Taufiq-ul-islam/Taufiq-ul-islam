@@ -46,8 +46,20 @@ I'm a developer passionate about building across the **Web2 and Web3 ecosystems*
 ## 📊 GitHub Contributions
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Taufiq-ul-islam&bg_color=ffffff&color=24292e&line=0969da&point=0969da&area=true&area_color=ddf4ff&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
+  <img
+    src="https://ghchart.rshah.org/0969DA/Taufiq-ul-islam"
+    alt="Taufiq's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
+
+<!-- <p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Taufiq-ul-islam/Taufiq-ul-islam/output/github-contribution-grid-snake.svg"
+    alt="Contribution Snake"
+    width="100%"
+  />
+</p> -->
 
 ---
 
