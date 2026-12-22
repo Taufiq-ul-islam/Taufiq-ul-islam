@@ -53,13 +53,13 @@ I'm a developer passionate about building across the **Web2 and Web3 ecosystems*
   />
 </p>
 
-<!-- <p align="center">
+<p align="center">
   <img
     src="https://raw.githubusercontent.com/Taufiq-ul-islam/Taufiq-ul-islam/output/github-contribution-grid-snake.svg"
     alt="Contribution Snake"
     width="100%"
   />
-</p> -->
+</p>
 
 ---
 
